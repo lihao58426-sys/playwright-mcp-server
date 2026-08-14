@@ -1,0 +1,28 @@
+# ── Python 生成物 ──
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ── 敏感数据（禁止上传！）──
+# 浏览器持久化登录态，可能含 cookie / 登录会话
+browser_profile/
+# 截图，可能含个人信息
+screenshots/
+# 采集到的岗位 / 业务数据
+jobs_*.json
+*.db
+*.sqlite
+
+# ── 备份文件 ──
+*.bak
+
+# ── 个人文档（非代码）──
+爬取策略.md
+
+# ── IDE / 系统文件 ──
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
